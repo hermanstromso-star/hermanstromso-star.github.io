@@ -25,10 +25,12 @@ body {
 
 #logo {
     display: flex;
-    justify-self: flex-start;
     grid-area: header;
     width: 100px;
     border-radius: 10px;
+    padding: 2px ;
+
+    
 
 }
 
@@ -37,22 +39,33 @@ body {
 
 
 header {
+    display: flex;
     grid-area: header;
-    z-index: 1000;
 
-margin-left: 100px;
+
+    margin-left: 100px;
     display: flex;
     align-items: center;
-    font-size: clamp(0.85rem, 1.5vw, 1.2rem);
-    padding: clamp(0.5rem, 1.5vw, 1rem) clamp(0.75rem, 2vw, 1.5rem);
-    background-color: rgb(145, 145, 145);
+    font-size: clamp(1rem, 1.5vw, 1.2rem);
+    font-weight: bold;
+    padding: clamp(0.5rem, 0.5vw, 1rem) clamp(0.75rem, 2vw, 1.5rem);
+    background-color: #1e1e1e;
+   color: #ffffff
+    
+    ;
+
 }
 
 nav {
   display: flex;
     flex-direction: row;
+    background-color: #1e1e1e;
     gap: clamp(0.5rem, 2vw, 1.5rem);
     margin-left: auto;
+    padding: 10px;
+    border-radius: 50px;
+   border: 2px solid #ffffff;
+    
 }
 main {
  
@@ -62,6 +75,7 @@ main {
   display: flex;
   flex-direction: column;
   gap: clamp(2rem, 5vw, 4rem);
+  border-radius: 15px;
 }
 
 .start-placeholder {
@@ -73,6 +87,7 @@ main {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  text-align: center;
   gap: 0.75rem;
 }
 
@@ -100,4 +115,5 @@ main {
   object-fit: cover;  
   border-radius: 16px;
   margin: 0 auto;
+  
 }
